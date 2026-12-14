@@ -16,7 +16,8 @@ name: dsh-whale
 model_api: google-cloud/gemini-4-neon
 install: >-
   uv venv --python 3.12 /opt/harness/venv
-  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+  && (uv pip install --python /opt/harness/venv/bin/python --index-url https://pypi.tuna.tsinghua.edu.cn/simple -r {src}/requirements.txt
+  || uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt)
 serve: /opt/harness/venv/bin/python {src}/serve.py
 env:
   COMPACT_AT_TOKENS: "150000"

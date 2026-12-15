@@ -29,6 +29,7 @@ for Claude, GLM, GPT-6 and DeepSeek-V4, `high` for other models).
 from __future__ import annotations
 
 import asyncio
+import base64
 import json
 import os
 import posixpath
@@ -130,10 +131,12 @@ client = openai.AsyncOpenAI(
 )
 
 SYSTEM = """You are an expert engineer working on a task in a Linux container. Your tools act inside it: bash (it \
-starts in {workdir}), read_file, write_file and edit_file. The container has no internet access.{mcp}
+starts in {workdir}), read_file, write_file, edit_file and view_image. The container has no internet access.{mcp}
 
 How to work:
 - Read the whole task, then look at the files you were given before choosing an approach.
+- Drawings and other images (PNG, JPEG, GIF, WebP) are inputs you can look at: call view_image with the file path to \
+see the image itself, and read labels, dimensions and notes off it rather than guessing from file names.
 - Work in small, verified steps. Compute numbers with code rather than by hand, and check units.
 - When the task says how the result is checked (a time limit, a format, a test), check it that way yourself.
 - Write each deliverable exactly where, under the name and in the format the task asks for. Write it early, then \
@@ -234,6 +237,14 @@ TOOLS = [
         old_text={"type": "string"},
         new_text={"type": "string"},
         replace_all={"type": "boolean"},
+    ),
+    tool(
+        "view_image",
+        "Look at an image file (PNG, JPEG, GIF or WebP) in the task container:"
+        " returns the image itself so you can read drawings, labels and"
+        " dimensions off it.",
+        ["path"],
+        path={"type": "string"},
     ),
 ]
 MCP_TOOLS = [
@@ -805,6 +816,7 @@ class Agent:
     self.tools = list(TOOLS)
     self.mcp: dict[str, tuple[MCPServer, dict[str, Any]]] = {}
     self.messages: list[dict[str, Any]] = []
+    self.pending_images: list[dict[str, Any]] = []
     self.prompt_tokens = 0
     # Each call asks for output_limit(): output_ceiling (MAX_OUTPUT_TOKENS,
     # lowered by shrink_output when the endpoint refuses that many), or less
@@ -913,6 +925,20 @@ class Agent:
       left = self.session.time_left()
       if left is not None:
         self.messages[-1]["content"] += f"\n[{int(left // 60)} minutes left]"
+      if self.pending_images:
+        images, self.pending_images = self.pending_images, []
+        self.messages.append({
+            "role": "user",
+            "content": [
+                {
+                    "type": "text",
+                    "text": (
+                        f"Image from view_image ({len(images)} attached):"
+                    ),
+                },
+                *images,
+            ],
+        })
       if self.prompt_tokens > self.compact_at():
         await self.compact()
 
@@ -1525,6 +1551,7 @@ class Agent:
           "read_file": self.read_file,
           "write_file": self.write_file,
           "edit_file": self.edit_file,
+          "view_image": self.view_image,
       }.get(name)
       return (
           clip(await handler(**args))
@@ -1597,6 +1624,41 @@ class Agent:
           " (python3, unzip -l, ...)"
       )
     return data.decode("utf-8", "replace") or "(empty file)"
+
+  async def view_image(self, path: str) -> str:
+    """Reads an image from the task container and queues it for the next message.
+
+    The image itself is sent to the model as an `image_url` content block in a
+    user message right after this tool result. Only the formats the model
+    endpoints accept are passed through (PNG, JPEG, GIF, WebP).
+
+    Args:
+      path: File path inside the task container.
+
+    Returns:
+      A short description of the image (format, size), or an error string.
+    """
+    data = await self.session.read_file(self.path(path))
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+      mime = "image/png"
+    elif data[:2] == b"\xff\xd8":
+      mime = "image/jpeg"
+    elif data[:6] in (b"GIF87a", b"GIF89a"):
+      mime = "image/gif"
+    elif data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+      mime = "image/webp"
+    else:
+      return f"error: {path} is not a PNG, JPEG, GIF or WebP image"
+    if len(data) > 20_000_000:
+      return f"error: {path} is too large for view_image ({len(data)} bytes)"
+    url = f"data:{mime};base64,{base64.b64encode(data).decode('ascii')}"
+    self.pending_images.append({
+        "type": "image_url",
+        "image_url": {"url": url},
+    })
+    return (
+        f"image {path}: {mime}, {len(data)} bytes - attached in the next message"
+    )
 
   async def write_file(
       self, path: str, content: str, append: bool = False

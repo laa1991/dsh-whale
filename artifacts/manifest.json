@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-14T17:44:40Z",
+  "harness": {
+    "name": "dsh-whale",
+    "model_api": "google-cloud/gemini-4-neon",
+    "tree": "6576e912e589366c91defda23b9d4da2935ee8092b4104d96566419a916e3cf1",
+    "files": {
+      ".gitignore": "100755 fda3ba9bfb473fac576abce66431240652b74131",
+      "LICENSE": "100755 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "README.md": "100755 a4fad72e81ca01ccd7ca9e8064cc5944a858a1eb",
+      "requirements.txt": "100755 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "serve.py": "100755 711cebeceb0656932afc76f6ad3f01f26efbf74c",
+      "submission.yaml": "100755 e91c5824c534b1dad944d93cc3f4c425267db37b",
+      "taskbridge.py": "100755 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "373758ea5cbec9f16c46b125542235200b689956",
+    "dirty": false
+  },
+  "tasks": {
+    "data-hall-mep-routing-offset": {
+      "run": "dsh-whale-20261215-005402",
+      "trial": "data-hall-mep-routing-offset__CCdb9nr",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "6576e912e589366c91defda23b9d4da2935ee8092b4104d96566419a916e3cf1",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "app/files/dc_model__hall_seed005_d100__mep_routing/output/solution.py": "b82fde1265be986fac5fdbd21bedc011ff8a9085"
+      },
+      "final_message": "5b2f05959310f2b7b2a1201b52bd44ee35c5f114",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}

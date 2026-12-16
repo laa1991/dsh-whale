@@ -1,0 +1,15 @@
+**Deliverable:** `/filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx` — Thelbridge Materials Acceptance Record on the house template (2 tables, 9 pp., sections 1–5 plus signature block), closing Verification Register Item 054.
+
+**Determination: REJECTED** — Lift 6 is not accepted and SF-26-0708 is not a valid record of acceptance.
+
+**Acceptance basis used (Spec 31 20 00 Rev.3, Art. 3.4.B, with 3.4.C/D):** ASTM D1557 Method C on the placed material — ≥95% of γd,max **and** moisture −1%/+2% of wopt, both satisfied independently at each test location, no averaging, no acceptance on density alone; D6938 direct-transmission, 1 test/5,000 sf/lift, min 3 per lift.
+
+**Limits:** Vantree VMT-25-0918-P04 (D1557 Method C, Larchwood Pit Package A structural fill): γd,max 128.4 pcf, wopt 9.2% → **min. 121.98 pcf (122.0)**, **moisture 8.2%–11.2%**; frequency 3 required / 4 taken.
+
+**What establishes that basis:** Art. 1.2.A.1/A.2 (D698 expressly excluded), 1.3.E, 1.4.C, 2.1.D, 3.7.B; VMT-25-0918-P04 (p.1 purpose, §7 p.3 "supersedes any earlier Proctor result… evaluated against Article 3.4.B"); accepted submittal 31-PR-A (NET 09/22/2025) and Register Item 012; RFI 014; Register Item 027 (Nash, dual criteria); the Contractor's own RB-FPR-BA-2026 Cover/Note 5 declaring 128.4/9.2 and Art. 3.4.B as the basis; Geotech Rpt Rev.2 §9.5 (p.19); DBM Rev.2 §10 (p.10); S-201 Rev.4.
+
+**Results re-evaluated (report used the wrong D698 curve, 118.6/12.1, Wexford Ridge Phase 1 CL-ML — non-Section-2.1 material):** FD-14 124.8 pcf/97.2%, 6.1% (**FAIL**, −3.1 pts) · FD-15 123.5/96.2%, 9.8% (PASS) · FD-16 122.9/95.7%, 10.4% (PASS) · FD-17 126.1/98.2%, 5.8% (**FAIL**, −3.4 pts). The report's "PASS" overstated compaction ~8 points and never evaluated moisture — on the report's own D698 curve all four would fail too (11.1–14.1% window).
+
+**Testing/record sufficiency:** method, gauge calibration/standard counts, lab independence, frequency, lift thickness and 24-h reporting conform; but the reference standard is wrong, the moisture criterion and required reporting content are absent, placed-material correspondence is undocumented (stockpile north of Block C per RFI 079 "subject to gradation retest" — letter TPM-25-079/gradation not on file), Lifts 1–5 reports (FDR-BA-01…05) missing, the Lift 5 E-4 rework retest is not recorded, subgrade memo TPM-26-063 and the 06/19 test-strip record missing, no Block A fill placement plan, and operator qualification is not evidenced (plus 6-in probe vs 7.2-in lift flagged for confirmation).
+
+**Before anything is built on the fill:** reissued report on D1557 denominators with moisture deviation and per-location disposition; rework + passing retests at FD-14/FD-17 areas; written placed-material correspondence (or new D1557); Lifts 1–5 reports and E-4 retest; subgrade/test-strip/placement-plan records; operator qualification and probe-depth confirmation; corrected pour-readiness item (b), RFI 125 closed, RFI 065 log entry corrected; Thelbridge written release — with the pad protected per Art. 3.8.A meanwhile.

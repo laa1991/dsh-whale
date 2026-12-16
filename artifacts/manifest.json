@@ -1,35 +1,367 @@
 {
   "format": 1,
   "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
-  "created": "2026-12-14T17:44:40Z",
+  "created": "2026-12-16T17:46:27Z",
   "harness": {
     "name": "dsh-whale",
     "model_api": "google-cloud/gemini-4-neon",
-    "tree": "6576e912e589366c91defda23b9d4da2935ee8092b4104d96566419a916e3cf1",
+    "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
     "files": {
       ".gitignore": "100755 fda3ba9bfb473fac576abce66431240652b74131",
       "LICENSE": "100755 261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
       "README.md": "100755 a4fad72e81ca01ccd7ca9e8064cc5944a858a1eb",
       "requirements.txt": "100755 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
-      "serve.py": "100755 711cebeceb0656932afc76f6ad3f01f26efbf74c",
+      "serve.py": "100755 87dae171d8a27d5a4fe439943bf342acb559518f",
       "submission.yaml": "100755 e91c5824c534b1dad944d93cc3f4c425267db37b",
       "taskbridge.py": "100755 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
     },
-    "commit": "373758ea5cbec9f16c46b125542235200b689956",
+    "commit": "ba45cc2ea914c6286831ea1accaea88b99b6f011",
     "dirty": false
   },
   "tasks": {
-    "data-hall-mep-routing-offset": {
-      "run": "dsh-whale-20261215-005402",
-      "trial": "data-hall-mep-routing-offset__CCdb9nr",
+    "cooling-water-flush-plan": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "cooling-water-flush-plan__KEQqaoE",
+      "ended": "ok",
+      "reward": 0.372222,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip": "fa425c06d7828a09c0f3f113bd7a1a75af5dce6e"
+      },
+      "final_message": "d286eceead6dfce542568de90317bba10c077b4d",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-device-takeoff": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "data-hall-device-takeoff__j2vBFEY",
+      "ended": "ok",
+      "reward": 0.226087,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip": "c2ef38cfd97f4dc77fd55077a25211bbeceeeca3"
+      },
+      "final_message": "9bb86c3ee479441d99332002f6c730efd53b7a44",
+      "deleted": [],
+      "skipped": [
+        {
+          "path": "trajectory.json",
+          "reason": "over 32 MiB"
+        }
+      ]
+    },
+    "division-26-specifications": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "division-26-specifications__XNdnQXJ",
+      "ended": "ok",
+      "reward": 0.242726,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip": "d092d692eb6f053f817d57d1efe9b047adb37130"
+      },
+      "final_message": "74b00154cce5542817d44c50b346f7acbccfe0f2",
+      "deleted": [],
+      "skipped": []
+    },
+    "eor-review-corrections": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "eor-review-corrections__wCGKUaR",
+      "ended": "ok",
+      "reward": 0.28549,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/dc_structural__eor_revision__blind/output/submission.zip": "89f7d48e57e12ea9a47f6362d62be835da38c848"
+      },
+      "final_message": "453f7ae2108d0808fb155a0b26651f75f831a0ab",
+      "deleted": [],
+      "skipped": []
+    },
+    "foundation-strategy": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "foundation-strategy__nwPPjB7",
+      "ended": "ok",
+      "reward": 0.741939,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/dc_structural__foundation_strategy__blind/output/submission.zip": "c9b407bd1187c330f3aed3ddf7dcc76222dbd9e5"
+      },
+      "final_message": "5eb20f7f81a2ae96168d508982e46c6cd0bcd65c",
+      "deleted": [],
+      "skipped": []
+    },
+    "frame-extension-method": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "frame-extension-method__AwrKQho",
+      "ended": "ok",
+      "reward": 0.3867,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/field_eng__constructability_4d__blind/output/submission.zip": "c65699ae033952c3ccc897f865e83145fbe2805b"
+      },
+      "final_message": "490476ff659b58a9029e6f443d9f92e922a0db4c",
+      "deleted": [],
+      "skipped": []
+    },
+    "heat-rejection-life-cycle-cost": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "heat-rejection-life-cycle-cost__Kd7SPWz",
+      "ended": "ok",
+      "reward": 0.321429,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip": "6ccfbba24d34d06b6fe83046cd2c62f0f68e8be2"
+      },
+      "final_message": "4a88fad58d548f8bc2ebe4f3ab255d6b57ac07e4",
+      "deleted": [],
+      "skipped": []
+    },
+    "lv-cable-sizing": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "lv-cable-sizing__ipqBZpa",
+      "ended": "ok",
+      "reward": 0.835482,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/electrical__lv_cable_sizing__blind/output/submission.zip": "7a96396da1afe18370c388fc66f42c831c33edbf"
+      },
+      "final_message": "d1b5759dba6360699cbe3bfa918453998690b2d4",
+      "deleted": [],
+      "skipped": []
+    },
+    "mv-conveyance-study": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "mv-conveyance-study__7T58ngm",
+      "ended": "ok",
+      "reward": 0.360349,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip": "dfcb618862f2d7f637fb4e003d3c15530cb004a8"
+      },
+      "final_message": "dff392342d534f6f4b2d5ed5b457d63384b845a4",
+      "deleted": [],
+      "skipped": []
+    },
+    "roof-deck-design": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "roof-deck-design__qpLFMZ5",
+      "ended": "ok",
+      "reward": 0.3,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip": "0ebfb5eea95f396ffe25921c784ec77af7e85f99"
+      },
+      "final_message": "aff36ad9eb7ff80832d4aa463ededa100a6167b9",
+      "deleted": [],
+      "skipped": []
+    },
+    "seismic-diaphragm-shear": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "seismic-diaphragm-shear__LKg5h43",
+      "ended": "ok",
+      "reward": 0.292437,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip": "efedf2ea6954d32b7583a0eb0e1dbdc0b6922a4a"
+      },
+      "final_message": "da4e95b0138ebcb1fec103096b088061f32efe88",
+      "deleted": [],
+      "skipped": []
+    },
+    "wind-diaphragm-shear": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-101640",
+      "trial": "wind-diaphragm-shear__sZ25iut",
+      "ended": "ok",
+      "reward": 0.206349,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip": "5c8bf2f98db1f0041e9981df8b20c0ee3b999f72"
+      },
+      "final_message": "f9d77eb9fa96f5dd2bdfeead8b166f384a40ab36",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-center-site-model": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-153134",
+      "trial": "data-center-site-model__RGVx8TT",
+      "ended": "ok",
+      "reward": 1.0,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "app/files/frontier__DCBim__p6_002/submission/model.ifc": "43d6f68d16b2ecce1cb811a071e49d636a540de9"
+      },
+      "final_message": "a0d4371fda1f68f7724483237f3ef3a9510fa2f2",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-153134",
+      "trial": "data-hall-mep-routing__8Jrz4XT",
       "ended": "ok",
       "reward": 0.0,
-      "tree": "6576e912e589366c91defda23b9d4da2935ee8092b4104d96566419a916e3cf1",
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py": "2093353ba2b1cbba76c9824435223f6d2e2d0774"
+      },
+      "final_message": "43097fa25ce66266c31ba2277042454e2c4ed1af",
+      "deleted": [],
+      "skipped": []
+    },
+    "data-hall-mep-routing-offset": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-153134",
+      "trial": "data-hall-mep-routing-offset__Bfp484g",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "app/files/dc_model__hall_seed005_d100__mep_routing/output/solution.py": "9da8faea50e8abcd4a69e7e8165e27c87b88ddb0"
+      },
+      "final_message": "c4c189ef4c00304bbdde4a67534ff5cee74d53d5",
+      "deleted": [],
+      "skipped": []
+    },
+    "fire-test-validation-memo": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-153134",
+      "trial": "fire-test-validation-memo__BfwmUQX",
+      "ended": "ok",
+      "reward": 0.586538,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "app/files/output/20251010_Bianca_Rennert_note.txt": "5f523615681263dde6a3c7bf9801094b85577d0f",
+        "app/files/output/CFDME-2025-041_Validation_Memo_E119_20251010.docx": "fdbcbdc43fa4ff8d09366632a11d98a5d71a722f",
+        "app/files/output/E119_validation_crossing_calculation.csv": "ee8599ac82e1d6a2e6f73ca03d3d0205f8792afe"
+      },
+      "final_message": "b14f28f22ef7128fbf6a0ff0f108d643be58abbe",
+      "deleted": [],
+      "skipped": []
+    },
+    "landscape-sheet-revision": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "dsh-whale-20261216-153134",
+      "trial": "landscape-sheet-revision__gEWAqug",
+      "ended": "ok",
+      "reward": 0.61039,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "files": {
+        "app/files/output/DSR_Ph3_L4_Resubmittal_Backup_Calcs_2026-10-31.xlsx": "67b4a445f6aed02d118f3ae5b65993f65483992d",
+        "app/files/output/DSR_Ph3_Memo_to_Callaway_L4_Resubmittal_2026-10-31.docx": "2f8f6a47208fbf2f7e2f6ab56172bf1ba49879d3",
+        "app/files/output/DSR_Ph3_Memo_to_Callaway_L4_Resubmittal_2026-10-31.pdf": "703961a894f793178822a0ab828285a1051e6cdf"
+      },
+      "final_message": "ea5b250d720d6ad08b54be90023bf5483c23ed1d",
+      "deleted": [],
+      "skipped": []
+    },
+    "emergency-spillway-check": {
+      "run": "dsh-whale-20261217-012147",
+      "trial": "emergency-spillway-check__e58PDYE",
+      "ended": "ok",
+      "reward": 0.918919,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
       "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
       "files": {
-        "app/files/dc_model__hall_seed005_d100__mep_routing/output/solution.py": "b82fde1265be986fac5fdbd21bedc011ff8a9085"
+        "filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx": "22e538f8d9f8c13787b4c26c38b9cdef0d625bd2"
       },
-      "final_message": "5b2f05959310f2b7b2a1201b52bd44ee35c5f114",
+      "final_message": "e04461d8a6c84734b58fc9d5e38ca730880a1f71",
+      "deleted": [],
+      "skipped": []
+    },
+    "engineers-estimate-check": {
+      "run": "dsh-whale-20261217-012147",
+      "trial": "engineers-estimate-check__dLmQMfX",
+      "ended": "ok",
+      "reward": 0.543478,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/Correspondence/Client/Memo_to_Callaway_2026-10-31.docx": "d51dcecb0fa6f840aae48203331d03836cc7e4be"
+      },
+      "final_message": "c28e53ab6746908fb0a720aa6d07973d3936168b",
+      "deleted": [],
+      "skipped": []
+    },
+    "fill-compaction-acceptance": {
+      "run": "dsh-whale-20261217-012147",
+      "trial": "fill-compaction-acceptance__59pRSQQ",
+      "ended": "ok",
+      "reward": 0.407407,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx": "9a320af5f4a61ca172fe6601d5c7b9b279e45083",
+        "filesystem/exports/build_record.py": "a488bcbafbe5b800b275bdcba3f5f8a2296c1a10"
+      },
+      "final_message": "58d660adef63c206db24205a92237e0653d2a982",
+      "deleted": [],
+      "skipped": []
+    },
+    "fire-solve-convergence": {
+      "run": "dsh-whale-20261217-012147",
+      "trial": "fire-solve-convergence__r966gXi",
+      "ended": "ok",
+      "reward": 0.434109,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/CFDME-2025-041_transient_solve_disposition_revA.docx": "35aac6aa6fa10bac33ecef6d362d415403ef0f6b"
+      },
+      "final_message": "ec5166c12b8d141ead52629ad0203307b94f2660",
+      "deleted": [],
+      "skipped": []
+    },
+    "footing-settlement-verification": {
+      "run": "dsh-whale-20261217-012147",
+      "trial": "footing-settlement-verification__2p8irf6",
+      "ended": "ok",
+      "reward": 0.306452,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/Thelbridge_Verification_Memo_Item051_BlockC.docx": "1302b47cb190a7e8d4f33a5007bf305e9cc930fb"
+      },
+      "final_message": "ebf4c764d51c2cb1248895e5542a3821ffe0ade8",
+      "deleted": [],
+      "skipped": []
+    },
+    "les-mesh-resolution": {
+      "run": "dsh-whale-20261217-012147",
+      "trial": "les-mesh-resolution__h5qu6bT",
+      "ended": "ok",
+      "reward": 0.536585,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/CFDME-2025-041_resolution_note_revA.docx": "9959f8acdcc15c05d4db121b1dd1fca94bfd0152"
+      },
+      "final_message": "2c2c0a4447a5baeb9d197be0fc704fbca1819388",
+      "deleted": [],
+      "skipped": []
+    },
+    "shoring-design-verification": {
+      "run": "dsh-whale-20261217-012147",
+      "trial": "shoring-design-verification__6py46t2",
+      "ended": "ok",
+      "reward": 0.393443,
+      "tree": "b51f4c958a3e523da4bf9c404a2d23d5fe415861ff8d9393785acf64e3633172",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/Thelbridge_Verification_Memo_Item048_BlockB.docx": "a80f389eb7c4b863ecb4114b39fe42f2bf2d89d0"
+      },
+      "final_message": "92a0d42c9f625290367dbef7e3922aa668a1c2dd",
       "deleted": [],
       "skipped": []
     }

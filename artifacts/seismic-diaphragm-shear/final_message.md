@@ -1,0 +1,13 @@
+The package is complete, internally consistent and verified. Final summary:
+
+## Delivered: `output/submission.zip` (5 files, no enclosing folder)
+
+| file | contents |
+|---|---|
+| `design_record.json` | SFRS = **intermediate_precast** (R = 4, Ω₀ = 2.5 / 2.0 collectors, C_d = 4), **LRFD**, ASCE/SEI 7‑22 §12.10.1/12.10.2; SDC D, RC III, I_e = 1.25, S_DS 0.44 / S_D1 0.24, site D, T = 0.243 s, C_s = 0.1375, W = 2 286.5 kip (future mass), V = 314.4 kip; 12 deck zones (P5/P3/P3/P5/P4/P2/P3/P4/P5/P4/P4/P5), 20 chord/collector/drag‑strut lines (all C1), wall lines JC1 ×1 / BA2 / WA2 @ 8 ft / 40×40 ft subdiaphragm, erection bracing 12 kip @ 20 ft, cost **USD 358 072** (cap 395 000) |
+| `diaphragm_plan.dxf` | two roof plans (E‑W and N‑S loading), feet, all seven required layers (`DIAPHRAGM_SHEAR`, `WALL_FORCE`, `CHORD`, `COLLECTOR`, `DECK_ZONE`, `GRID`, `TITLE`), w_px = 838 / 1275 plf along the building (plus 1117 / 956 plf beam‑span load), zone design shears vs φS_n, wall‑line F_x, chord/collector/drag‑strut runs and forces, zone patterns, revision block and LRFD statement |
+| `seismic_calculations.xlsx` | sheets `WEIGHTS`, `BASE_SHEAR`, `DIAPHRAGM_FORCES`, `WALL_FORCES` (S01–S12 × 4 lines), `PARAPET_ANCHORAGE`, `CHORD_FORCES` |
+| `constraint_register.xlsx` | **75** requirements (61 hard) with document, clause/table/section, value and items bound — SDC‑02, DAP‑2, PR‑07, ERC‑07, OBD, RFI‑041, ERL‑2026‑08, scan report, A‑101/S‑201/M‑601 (REV 3), BDS‑2026‑DT REV 6, RPC‑CAT REV 3, PROC‑114 REV 2, GEO‑2026‑071, ASCE 7‑22, ACI 318‑19, AISI S310, UFC 3‑301‑01, FEMA P‑2192 / P‑2082, 29 CFR 1926.704 |
+| `design_basis.md` | system selection and why it is cost‑efficient (intermediate only permitted/cost‑viable), 10 conflict resolutions, governing check per wall line (base tie‑down on S, N, W; wall anchorage on E), alternatives rejected (12), cost table against the budget |
+
+Key results: max deck zone utilisation 0.88 (Z8), joint connectors 8.45 kip vs 18.0, base tie‑downs 52.6 kip vs 66.0, wall anchorage 0.61/0.74, drift C_dδ/I_e = 2.90 in ≤ 4.0 in, installation USD 358 072 (91 % of the 395 000 cap). Corrections made in this final pass: stale DXF note values (k_a, anchors, A_x), A_x = 1.195 for the erection case, governing wall‑line family, w_px reporting columns, ASCE 7‑22 equation numbering, `wall_trib_height_ft` = 17.16 ft (lever form), removal of a wind‑memo register row, and 8 additional registered requirements.

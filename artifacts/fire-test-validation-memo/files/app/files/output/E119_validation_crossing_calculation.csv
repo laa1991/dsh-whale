@@ -1,0 +1,23 @@
+# CFDME-2025-041 — E119 companion validation rollup audit, 10/10/2025
+# Source run: Validation/E119_companion_sim_results.csv (OAS-WUI-01_revC); initial ambient 21.0 degC
+# Crossing times interpolated linearly between bracketing 1-min output rows; reported to nearest minute.
+quantity,value,unit,basis
+single_point_limit_rise,181,degC,ASTM E119 single-point criterion (325 degF)
+average_limit_rise,139,degC,ASTM E119 nine-thermocouple mean criterion (250 degF)
+single_point_crossing_exact,130.94,min,run T_unexposed_max_C trace vs 181 degC rise (202.0 degC absolute)
+single_point_crossing_reported,131,min,rounded to nearest minute; governing S
+average_crossing_exact,176.10,min,run T_unexposed_avg_C trace vs 139 degC rise (160.0 degC absolute)
+average_crossing_reported,176,min,rounded to nearest minute
+D_certified,118,min,Red Butte RBFMT-25-0918 section 5.3; Ironwood IWFPE-CERT-25-0374 section 2
+E,13,min,S - D = 131 min - 118 min (exact 12.94 min); positive = over-prediction
+primary_criterion,11.8,min,10 percent of D = 0.10 x 118 min
+u_num,4,min,Validation Procedure rev 2 section 4 default
+u_inp,6,min,Validation Procedure rev 2 section 4 default
+u_exp,5,min,Validation Procedure rev 2 section 4 default
+u_val_computed,8.77,min,RSS sqrt(4^2 + 6^2 + 5^2) = sqrt(77)
+u_val_reported,9,min,reported to whole minutes per Procedure section 4
+largest_S_clearing_primary_criterion,129.8,min,D + 11.8 min
+test_criterion_separation,45,min,163 min - 118 min
+run_criterion_separation,45.16,min,176.10 min - 130.94 min (reported 45 min)
+test_governing_above_mean,85,degC,181 degC rise - approx 96 degC mean rise at 118 min
+run_governing_above_mean,91.2,degC,181.0 degC rise - 89.8 degC mean rise at 130.94 min

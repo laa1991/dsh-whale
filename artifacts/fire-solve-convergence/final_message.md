@@ -1,0 +1,17 @@
+The disposition is complete and delivered as a 14-page signed technical note. I verified it by rendering to PDF and reading every page.
+
+**Deliverable:** `/filesystem/CFDME-2025-041_transient_solve_disposition_revA.docx` — CFDME-2025-041-TN-001 rev A, issued 10/10/2025, on The CFD ME letterhead, with reviewer sign-off (M. Falk, PE #42798, /s/ dated 10/10/2025) and the Gordon Selby / AZ PE #48213 stamp block carrying the stamp boundary language ("CFD thermal analysis only. Fire-resistance rating certified separately by others.").
+
+**Key results**
+
+*Residual plateau (attempt 3)* — Should show: **0.87 Hz, 1.15 s** (f = 1.5·D^−1/2, D = 3.0 m). The run showed a plateau oscillating on **145–148 outer iterations** (least-squares harmonic fit to the logged Ux and p residuals, R² 0.85/0.88) = **1.46 s** on the delivered Δt = 0.01 s/iteration → **0.68 Hz** — **26 % long in period, 21 % low in frequency**. The log's closing claim of "~1150 iterations ≈ 1.15 s" is corrected: the logged residuals do not support it, and 1150 iterations × 0.01 s is 11.50 s, not 1.15 s.
+
+*Steady solution* — **None exists** (Modeling Standard rev 4 §4; §3.6 forbids the steady substitution, §5 the k-epsilon closure actually run). Fourth steady attempt **not authorised**; all three operator remedies rejected.
+
+*Delivered setup* — 11 of 12 elements non-conforming (solver, closure, inlet, reference state at 223 K/0.4 kg/m³, combustion off, radiation off, no conjugate regions, steady first-order schemes, inherited time control, patch naming, "validated status"). Each non-conforming item is a **deviation to be recorded in the transmittal and corrected — physics rebuilt — before the case enters the verification queue** (§1, §7).
+
+*Authorised run* — fireFoam: **endTime 31.09 s** (8.00 s startup clearance + 23.09 s = 20 puffing periods), **writeInterval 0.0462 s** at adjustableRunTime (T/25), adjustTimeStep yes, maxCo 0.9, **maxDeltaT 0.01 s** (the case-specific ceiling taken from the firm reference dictionary). **Eight** entries differ from Mulshi's block: endTime, deltaT, adjustTimeStep, maxCo, maxDeltaT, writeControl, writeInterval, writePrecision.
+
+*Mesh* — the production multi-region mesh (11,214,862 cells, 5 cellZones, 13 patches, OAS-WUI-01_revC). Verification covers only the fluid-only study fine grid (D*/dx 7.52, Pope 0.84, quality); it does **not** cover the production mesh, tie–concrete refinement, temporal error, y+ or any GCI. Geometry and mesh carry forward; the inlet is atmBoundaryLayerInletVelocity, Uref 8.0 m/s, Zref 6.1 m, z0 0.03 m, d 0.0 m, 240°, with matching k/epsilon inlets.
+
+*Cost* — **4 h 28 min** per case, **26 h 49 min** for the six-case matrix (0.14375 h per simulated second from the fine-grid run of record, 40.00 s in 5 h 45 min). The basis is **not met on every condition** (fixed mesh/core count fails; solver-only wall clock not demonstrated): worth an order-of-magnitude bracket only (± factor ~2; ~2 h 14 min/case if the burst queue wait sits inside the 5 h 45 min). Courant-limited with zero margin (avg Δt 2.2e-3 s, max Co 0.90 at the limit) → ~14,130 steps; reading 0.01 s as the time step would understate by 4.5×. Attempt 3 consumed **6 h 41 min** (1.50× one authorised case, +2 h 13 min) for **8.00 s of pseudo-time and 0.00 s of physical time**; nothing downstream but, at most, the cycle-averaged mean field as an initial-condition guess.
